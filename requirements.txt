@@ -1,0 +1,12 @@
+tensorflow
+opencv-python
+numpy<2.0
+pandas
+matplotlib
+kagglehub
+notebook
+ipykernel
+scikit-learn
+seaborn
+mediapipe
+streamlit
